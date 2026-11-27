@@ -1,0 +1,18 @@
+@media (max-width: 760px) {
+  .section-featured.section {
+    padding-top: 191px;
+  }
+
+  .testimonial-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .testimonial-inner > *,
+  .review-swiper {
+    min-width: 0;
+  }
+
+  .review-swiper {
+    max-width: 100%;
+  }
+}

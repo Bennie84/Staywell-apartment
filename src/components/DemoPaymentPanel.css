@@ -1,0 +1,145 @@
+.demo-payment-card {
+  margin: 0 0 19px;
+  padding: 18px;
+  border: 1px solid #e3e8e2;
+  background: #f9faf7;
+  text-align: left;
+}
+
+.payment-panel-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.payment-status-icon {
+  width: 31px;
+  height: 31px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #55725d;
+  background: #e9f0e9;
+}
+
+.payment-complete .payment-status-icon {
+  color: white;
+  background: #6f8978;
+}
+
+.payment-panel-title h2 {
+  margin: 1px 0 4px;
+  color: #343c36;
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.payment-panel-title p {
+  margin: 0;
+  color: #7e867f;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.payment-methods {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.payment-methods legend {
+  margin-bottom: 8px;
+  color: #626a63;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.payment-method {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  padding: 10px 8px;
+  border: 1px solid #e2e6e1;
+  background: white;
+  color: #627568;
+  cursor: pointer;
+}
+
+.payment-method.selected {
+  border-color: #708977;
+  background: #f2f6f1;
+}
+
+.payment-method input {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  accent-color: #496552;
+}
+
+.payment-method > span {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.payment-method strong {
+  color: #3f4941;
+  font-size: 8px;
+  font-weight: 600;
+}
+
+.payment-method small {
+  color: #858d86;
+  font-size: 7px;
+}
+
+.demo-payment-notice {
+  margin: 12px 0;
+  color: #777f78;
+  font-size: 8px;
+  line-height: 1.6;
+}
+
+.payment-submit {
+  width: 100%;
+  min-height: 42px;
+  font-size: 10px;
+}
+
+.payment-submit:disabled {
+  cursor: wait;
+  opacity: .7;
+}
+
+.payment-reference {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 0;
+  border-block: 1px solid #e5e9e3;
+  color: #7d857e;
+  font-size: 8px;
+}
+
+.payment-reference strong {
+  color: #45554a;
+  font-size: 9px;
+}
+
+@media (max-width: 480px) {
+  .demo-payment-card {
+    padding: 13px;
+  }
+
+  .payment-methods {
+    grid-template-columns: 1fr;
+  }
+}
